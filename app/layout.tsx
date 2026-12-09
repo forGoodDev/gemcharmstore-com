@@ -4,7 +4,7 @@ import "./globals.css";
 import { STORE } from "@/lib/store";
 
 export const metadata: Metadata = {
-  title: `${STORE.name} — Үнэт эдлэл ба гоёл чимэглэл`,
+  title: `${STORE.name} — Үнэт эдлэл ба гоёл чимэглэлийн демо дэлгүүр`,
   description: STORE.tagline,
   openGraph: {
     title: STORE.name,
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 const themeInitScript = `
 (function() {
   try {
-    var saved = localStorage.getItem("charm-theme");
+    var saved = localStorage.getItem("charm-demo-theme");
     var theme = saved === "day" || saved === "night"
       ? saved
       : (new Date().getHours() >= 6 && new Date().getHours() < 19 ? "day" : "night");
