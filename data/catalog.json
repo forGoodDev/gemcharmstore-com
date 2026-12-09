@@ -1,27 +1,7 @@
 {
   "source": "https://gemcharmstore.com",
-  "capturedAt": "2026-12-09T08:06:05.231Z",
+  "capturedAt": "2026-12-09T09:25:44.651Z",
   "sourceTotal": 17,
-  "pageCount": 1,
-  "bestsellerIds": [
-    589015,
-    757569,
-    489061,
-    592311,
-    589128,
-    548326,
-    607720,
-    766887,
-    750392,
-    746703,
-    584140,
-    622309,
-    763194,
-    622308,
-    483406,
-    624684,
-    746627
-  ],
   "categories": [
     {
       "id": 163374,
@@ -71,6 +51,7 @@
       "id": 766887,
       "name": "Ванны Чулуун Дэвсгэр",
       "path": "/products/276268/766887",
+      "createdAt": "2025-12-22T05:54:38.888Z",
       "categories": [
         276268
       ],
@@ -78,6 +59,7 @@
       "sale": 74000,
       "availability": "available",
       "sku": "",
+      "shortDescription": "Манай Чулуун Ванны Дэвсгэр нь усыг хамгийн хурдан хэдхэн секундэд шингээдэг супер дэвсгэр юм. 👀💨😁",
       "images": [
         "https://cdn.zochil.shop/a1d87f85-1dc1-4eba-aba8-ba38468a888e.jpg",
         "https://cdn.zochil.shop/5ada1310-3299-41a5-9eb5-2036c43b4274.jpg"
@@ -87,6 +69,7 @@
       "id": 763194,
       "name": "Уураар Цэвэрлэгч(Өндөр Даралтын)",
       "path": "/products/276268/763194",
+      "createdAt": "2025-12-14T15:40:52.472Z",
       "categories": [
         276268
       ],
@@ -94,6 +77,7 @@
       "sale": 150000,
       "availability": "available",
       "sku": "",
+      "shortDescription": "Өндөр температурын даралтат уураар цэвэрлэгч 💨",
       "images": [
         "https://cdn.zochil.shop/86c2b663-9ba9-4fa1-ab1a-3d6f53693c86.png",
         "https://cdn.zochil.shop/cd26ba49-7bf9-4154-a1dd-27da94cfc5f5.png",
@@ -110,6 +94,7 @@
       "id": 757569,
       "name": "Соронзон Маскара 1+1🥰",
       "path": "/products/271789/757569",
+      "createdAt": "2025-12-03T14:46:13.572Z",
       "categories": [
         271789
       ],
@@ -117,6 +102,7 @@
       "sale": 39900,
       "availability": "sold-out",
       "sku": "",
+      "shortDescription": "✨ Cоронзон Маскара — 1+1 Өнөөдөр аваарай 🥰🎁!",
       "images": [
         "https://cdn.zochil.shop/5b54c695-7aec-422c-ae26-d6fe534a23fd.png",
         "https://cdn.zochil.shop/b81d5040-22b7-456b-8d13-72ec57db19d1.png",
@@ -130,6 +116,7 @@
       "id": 750392,
       "name": "Өвлийн Шилэн Трико",
       "path": "/products/271789/750392",
+      "createdAt": "2025-11-22T08:20:55.715Z",
       "categories": [
         271789
       ],
@@ -137,6 +124,7 @@
       "sale": 30500,
       "availability": "available",
       "sku": "",
+      "shortDescription": "❄️  Арьс Шиг Харагддаг Өвлийн Дулаан Трико! ✨",
       "images": [
         "https://cdn.zochil.shop/ad241d62-3653-4776-acd5-fcc44ecab137.png",
         "https://cdn.zochil.shop/cd07b927-b7b6-47b8-8d6f-3c2f691059b3.png",
@@ -147,6 +135,7 @@
       "id": 746703,
       "name": "Шидэт Самбар",
       "path": "/products/271788/746703",
+      "createdAt": "2025-11-16T07:13:31.857Z",
       "categories": [
         271788
       ],
@@ -154,6 +143,7 @@
       "sale": 26000,
       "availability": "available",
       "sku": "",
+      "shortDescription": "Та зургуудаа хажуу тийш гүйлгэн Хайрцагнууд тус бүрийн нэрийг уншин захиалгаа зөв хийнэ үү, Баярлалаа! 🤗",
       "images": [
         "https://cdn.zochil.shop/0354df63-29b9-42c4-b783-6011c789fb05.jpg",
         "https://cdn.zochil.shop/50906efc-0bf9-4b0a-8cc6-227afb7645be.jpg",
@@ -165,6 +155,7 @@
       "id": 746627,
       "name": "Соронзон Minecraft",
       "path": "/products/271788/746627",
+      "createdAt": "2025-11-16T05:12:46.443Z",
       "categories": [
         271788
       ],
@@ -172,6 +163,7 @@
       "sale": 43500,
       "availability": "available",
       "sku": "",
+      "shortDescription": "Та зургуудаа хажуу тийш гүйлгэн тоо ширхэгийг харан захиалгаа зөв хийнэ үү, Баярлалаа! 🤗",
       "images": [
         "https://cdn.zochil.shop/0e1763b6-03a5-49cc-9200-29834e53051c.jpg",
         "https://cdn.zochil.shop/d744f4cc-6cab-40de-89c3-c73263f0799b.jpg",
@@ -188,6 +180,7 @@
       "id": 624684,
       "name": "Эр Цэрэг -Cuban Chain",
       "path": "/products/163374/624684",
+      "createdAt": "2025-03-14T04:24:27.274Z",
       "categories": [
         163374
       ],
@@ -195,6 +188,7 @@
       "sale": 72500,
       "availability": "available",
       "sku": "",
+      "shortDescription": "Кубан Гинж(Cuban Chain) + Сэтгэлийн үгтэй хуудас + Гэрэлтдэг Хайрцаг!",
       "images": [
         "https://cdn.zochil.shop/25c9b6fa-0abf-4d22-b049-0a3a40fd5129.png",
         "https://cdn.zochil.shop/9395c39f-4b54-4031-a6f6-e2203b166423.png",
@@ -205,6 +199,7 @@
       "id": 622309,
       "name": "Хүү Бэлэг- Cuban Chain",
       "path": "/products/163374/622309",
+      "createdAt": "2025-03-09T07:26:49.982Z",
       "categories": [
         163374
       ],
@@ -212,6 +207,7 @@
       "sale": 72500,
       "availability": "available",
       "sku": "",
+      "shortDescription": "Кубан Гинж(Cuban Chain) + Сэтгэлийн үгтэй хуудас + Гэрэлтдэг Хайрцаг!",
       "images": [
         "https://cdn.zochil.shop/9ce29056-ba96-46cc-82a8-93a52df91089.png",
         "https://cdn.zochil.shop/69f39f03-a63d-48bb-afa8-88ae3e621c67.png",
@@ -225,6 +221,7 @@
       "id": 622308,
       "name": "Аавын Бэлэг- Cuban Chain",
       "path": "/products/163374/622308",
+      "createdAt": "2025-03-09T07:26:46.444Z",
       "categories": [
         163374
       ],
@@ -232,6 +229,7 @@
       "sale": 72500,
       "availability": "available",
       "sku": "",
+      "shortDescription": "Кубан Гинж(Cuban Chain) + Сэтгэлийн үгтэй хуудас + Гэрэлтдэг Хайрцаг!",
       "images": [
         "https://cdn.zochil.shop/2270cfa4-7a33-41f4-9c4e-b06e9e028169.png",
         "https://cdn.zochil.shop/5b854aa0-2b89-419e-80a1-c5f1e66113dd.png",
@@ -245,6 +243,7 @@
       "id": 607720,
       "name": "Хайртдаа-Cuban Chain",
       "path": "/products/163374/607720",
+      "createdAt": "2025-02-26T07:01:32.666Z",
       "categories": [
         163374
       ],
@@ -252,6 +251,7 @@
       "sale": 72500,
       "availability": "available",
       "sku": "",
+      "shortDescription": "Кубан Гинж(Cuban Chain) + Сэтгэлийн үгтэй хуудас + Гэрэлтдэг Хайрцаг!",
       "images": [
         "https://cdn.zochil.shop/52db3d41-7c75-457d-9e05-7b11ae0eb4a1.png",
         "https://cdn.zochil.shop/4743df7f-3fee-4001-99a9-2bf9a3437238.png",
@@ -263,6 +263,7 @@
       "id": 592311,
       "name": "Хясаат Сувд Зүүлт",
       "path": "/products/163374/592311",
+      "createdAt": "2025-01-27T07:20:36.375Z",
       "categories": [
         163374
       ],
@@ -270,6 +271,7 @@
       "sale": 55000,
       "availability": "available",
       "sku": "",
+      "shortDescription": "Далайн Гүнээс Олборлон Авчирсан Бодит Хясаат Сувдыг хайртай хүндээ бэлэглэж Мөнхийн Хайраа Бэхжүүлээрэй!",
       "images": [
         "https://cdn.zochil.shop/7e9e5b2b-1d52-4a07-9f41-a0c325b99451.png",
         "https://cdn.zochil.shop/bab76f00-45e6-4a24-b2cb-9ea5b4a9b091.png",
@@ -283,6 +285,7 @@
       "id": 589128,
       "name": "Титэм Бөгж",
       "path": "/products/163374/589128",
+      "createdAt": "2025-01-19T12:38:11.372Z",
       "categories": [
         163374
       ],
@@ -290,6 +293,7 @@
       "sale": 89000,
       "availability": "available",
       "sku": "",
+      "shortDescription": "Та зургуудаа хажуу тийш гүйлгэн Хайрцагнууд тус бүрийн нэрийг уншин захиалгаа зөв хийнэ үү, Баярлалаа! 🤗",
       "images": [
         "https://cdn.zochil.shop/bd788ffa-9237-439f-88f9-c68bfb2346e8.png",
         "https://cdn.zochil.shop/d816385c-abbc-471c-bfa7-0c74a3f54e77.png",
@@ -309,6 +313,7 @@
       "id": 589015,
       "name": "Чарм Зүүлт",
       "path": "/products/163374/589015",
+      "createdAt": "2025-01-19T02:40:36.795Z",
       "categories": [
         163374
       ],
@@ -316,6 +321,7 @@
       "sale": 65000,
       "availability": "available",
       "sku": "",
+      "shortDescription": "Та зургуудаа хажуу тийш гүйлгэн Зүүлт/Бөгжнүүд тус бүрийн нэрийг уншин захиалгаа зөв хийнэ үү, Баярлалаа! 🤗",
       "images": [
         "https://cdn.zochil.shop/6b32ebbe-904a-4fa9-a2b8-b8787d535636.png",
         "https://cdn.zochil.shop/fff98ac8-67f3-4133-ac06-02abc3861083.png",
@@ -341,6 +347,7 @@
       "id": 584140,
       "name": "Хос Соронзон Бугуйвч",
       "path": "/products/163374/584140",
+      "createdAt": "2025-01-05T08:26:56.902Z",
       "categories": [
         163374
       ],
@@ -348,6 +355,7 @@
       "sale": 60000,
       "availability": "available",
       "sku": "12334₮\"-бөdafaбйөй",
+      "shortDescription": "Surprise Дүүрэн Бэлэг\nХос Соронзон Бугуйвч Нандин Хайрцган дотор таны гарт  💍🎁",
       "images": [
         "https://cdn.zochil.shop/c27de9b0-6894-4249-81e0-3d9bc717ddf1.png",
         "https://cdn.zochil.shop/9867a090-5df2-4df3-8f39-edf3629d5a39.png",
@@ -360,6 +368,7 @@
       "id": 548326,
       "name": "Чарм-Хөвсгөр Бөгж",
       "path": "/products/163374/548326",
+      "createdAt": "2024-10-31T22:30:26.158Z",
       "categories": [
         163374
       ],
@@ -367,6 +376,7 @@
       "sale": 85000,
       "availability": "available",
       "sku": "12334₮\"-бө",
+      "shortDescription": "Хөвсгөр бөгжинд Нуугдсан Алмаз Чарм Бөгж 💍🎁",
       "images": [
         "https://cdn.zochil.shop/a49ddff1-e749-4d20-b7f5-dfda6cf75407.png",
         "https://cdn.zochil.shop/1d6c9a7e-ade5-4a4b-8dcc-00e512695958.png",
@@ -379,6 +389,7 @@
       "id": 489061,
       "name": "Чарм Бөгж",
       "path": "/products/163374/489061",
+      "createdAt": "2024-05-21T07:50:29.407Z",
       "categories": [
         163374
       ],
@@ -386,6 +397,7 @@
       "sale": 69000,
       "availability": "available",
       "sku": "",
+      "shortDescription": "Та зургуудаа хажуу тийш гүйлгэн Зүүлт/Бөгжнүүд тус бүрийн нэрийг уншин захиалгаа зөв хийнэ үү, Баярлалаа! 🤗",
       "images": [
         "https://cdn.zochil.shop/91ec6e11-215b-45a2-a852-fd901ff32d9d.png",
         "https://cdn.zochil.shop/b282e29a-6b64-459a-b18f-1d5a68ebfd22.png",
@@ -410,6 +422,7 @@
       "id": 483406,
       "name": "Алтлаг Хөвд Бөгж Сет- 10 КАРАТ АЛТ",
       "path": "/products/163374/483406",
+      "createdAt": "2024-05-06T06:20:20.311Z",
       "categories": [
         163374
       ],
@@ -417,6 +430,7 @@
       "sale": 299000,
       "availability": "available",
       "sku": "12345",
+      "shortDescription": "Үзэсгэлэнт чимэг хийцтэй Алтлаг Хөвд Бөгж Сет нь 10К шар алтаар хучигдсан бөгөөд Агат Эрдэнийн Чулуун дээр хийгдсэн энгийн хэрнээ гоёмсог загвар юм. Энэхүү бөгжийг сүйн бөгж, амлалтын бөгж, хуримын бөгж эсвэл гоёл чимэглэл болгон зүүхэд тохиромжтой.",
       "images": [
         "https://cdn.zochil.shop/7c36f9c2-134b-4988-8c7a-95732fbf59e0.png",
         "https://cdn.zochil.shop/f74d321e-1d26-4f6f-93c3-2903fe713e2b.png",

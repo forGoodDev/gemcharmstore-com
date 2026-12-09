@@ -1,10 +1,19 @@
 import type { Metadata } from "next";
+import { Cormorant_Garamond } from "next/font/google";
 import "@fontsource-variable/onest";
 import "./globals.css";
 import { STORE } from "@/lib/store";
 
+const cormorant = Cormorant_Garamond({
+  subsets: ["cyrillic", "latin"],
+  weight: ["400", "500", "600", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-cormorant",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
-  title: `${STORE.name} — Үнэт эдлэл ба гоёл чимэглэлийн демо дэлгүүр`,
+  title: `${STORE.name} — Үнэт эдлэл ба тансаг гоёл чимэглэл`,
   description: STORE.tagline,
   openGraph: {
     title: STORE.name,
@@ -16,7 +25,7 @@ export const metadata: Metadata = {
 const themeInitScript = `
 (function() {
   try {
-    var saved = localStorage.getItem("charm-demo-theme");
+    var saved = localStorage.getItem("charm-atelier-theme");
     var theme = saved === "day" || saved === "night"
       ? saved
       : (new Date().getHours() >= 6 && new Date().getHours() < 19 ? "day" : "night");
@@ -31,7 +40,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="mn" suppressHydrationWarning>
+    <html lang="mn" className={cormorant.variable} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>

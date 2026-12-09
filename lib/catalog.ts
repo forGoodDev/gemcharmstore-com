@@ -11,11 +11,13 @@ export interface Product {
   id: number;
   name: string;
   path: string;
+  createdAt: string | null;
   categories: number[];
   price: number | null;
   sale: number | null;
   availability: "available" | "sold-out" | "unknown";
   sku: string;
+  shortDescription: string;
   images: string[];
 }
 
@@ -23,8 +25,6 @@ export interface CatalogSnapshot {
   source: string;
   capturedAt: string;
   sourceTotal: number;
-  pageCount: number;
-  bestsellerIds: number[];
   categories: Category[];
   products: Product[];
 }
@@ -37,40 +37,61 @@ export const jewelryProducts: Product[] = catalog.products.filter((p) =>
   p.categories.includes(JEWELRY_CATEGORY_ID)
 );
 
-export const bestSellingJewelry: Product[] = [483406, 589128, 589015, 592311]
+// Newest products recently added to gemcharmstore.com (sorted newest first)
+export const latestArrivals: Product[] = [...catalog.products]
+  .sort((a, b) => (b.createdAt ?? "").localeCompare(a.createdAt ?? ""))
+  .slice(0, 6);
+
+// Curated fine jewelry bestsellers
+export const bestSellingJewelry: Product[] = [483406, 589128, 589015, 489061]
   .map((id) => jewelryProducts.find((p) => p.id === id))
   .filter((p): p is Product => Boolean(p));
 
+// Curated gift jewelry pieces (with real gift-box photography & Mongolian poem cards)
 export const giftJewelry: Product[] = [607720, 622308, 622309, 584140]
   .map((id) => jewelryProducts.find((p) => p.id === id))
   .filter((p): p is Product => Boolean(p));
 
+export const EDITORIAL_ASSETS = {
+  necklacePortrait: "https://cdn.zochil.shop/6b32ebbe-904a-4fa9-a2b8-b8787d535636.png",
+  handRingPortrait: "https://cdn.zochil.shop/91ec6e11-215b-45a2-a852-fd901ff32d9d.png",
+  mossAgateMacro: "https://cdn.zochil.shop/7c36f9c2-134b-4988-8c7a-95732fbf59e0.png",
+  crownRingMacro: "https://cdn.zochil.shop/bd788ffa-9237-439f-88f9-c68bfb2346e8.png",
+  mahoganyGiftBox: "https://cdn.zochil.shop/52db3d41-7c75-457d-9e05-7b11ae0eb4a1.png",
+  coupleBracelet: "https://cdn.zochil.shop/c27de9b0-6894-4249-81e0-3d9bc717ddf1.png",
+} as const;
+
 export const JEWELRY_COLLECTIONS = [
   {
     id: "rings",
-    title: "Бөгж & Алтлаг Сет",
-    subtitle: "10 карат алт болон нарийн хийцтэй титэм, чарм бөгжүүд",
+    title: "Бөгж & 10K Алтлаг Сет",
+    subtitle: "Байгалийн хөвд агат чулуу, титэм болон нарийн шигтгээт бөгжүүд",
     productIds: [483406, 589128, 548326, 489061],
-    cover: "https://cdn.zochil.shop/61b50469-f506-44db-844b-16640d84e904.jpg",
+    cover: EDITORIAL_ASSETS.handRingPortrait,
   },
   {
     id: "necklaces",
-    title: "Сувд & Чарм Зүүлт",
-    subtitle: "Хясаат сувд болон өдөр тутмын нарийн чарм зүүлтүүд",
-    productIds: [592311, 589015],
-    cover: "https://cdn.zochil.shop/8d661a0e-d41c-460f-b1f1-2354f500b579.jpg",
+    title: "Чарм & Хясаат Сувд Зүүлт",
+    subtitle: "Дөрвөн навчит хошоонгор зүүлт болон байгалийн сувдан бэлгийн сет",
+    productIds: [589015, 592311],
+    cover: EDITORIAL_ASSETS.necklacePortrait,
   },
   {
     id: "gifts",
-    title: "Бэлгийн Cuban Chain & Хос Бугуйвч",
-    subtitle: "Хайртай хүндээ, аавдаа, хүүдээ өгөх утга учиртай бэлэг",
+    title: "Мэндчилгээт Бэлгийн Хайрцаг",
+    subtitle: "Хайртдаа, аавдаа, хүүдээ зориулах модон LED хайрцагтай Cuban Chain & хос бугуйвч",
     productIds: [607720, 622308, 622309, 624684, 584140],
-    cover: "https://cdn.zochil.shop/419bc269-6109-4e13-8f64-4821bb80945b.jpg",
+    cover: EDITORIAL_ASSETS.mahoganyGiftBox,
   },
 ] as const;
 
 export function effectivePrice(p: Product): number {
   return p.sale ?? p.price ?? 0;
+}
+
+export function discountPercent(p: Product): number | null {
+  if (!p.price || !p.sale || p.sale >= p.price) return null;
+  return Math.round(((p.price - p.sale) / p.price) * 100);
 }
 
 export function formatMnt(amount: number | null): string {

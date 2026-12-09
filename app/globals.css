@@ -1,37 +1,41 @@
 :root,
 [data-theme="day"] {
-  --bg: #eae4d9;
-  --bg-elevated: #e0d8c8;
-  --surface: #f4efe6;
-  --surface-strong: #e8dfd0;
-  --ink: #11231d;
-  --ink-muted: #4b5d56;
-  --accent: #16594a;
-  --accent-bright: #1f7561;
-  --accent-soft: rgba(22, 89, 74, 0.11);
-  --bronze: #9e7346;
-  --border: rgba(17, 35, 29, 0.13);
-  --border-strong: rgba(22, 89, 74, 0.34);
-  --glass: rgba(13, 30, 25, 0.9);
-  --shadow: 0 22px 52px -24px rgba(13, 30, 25, 0.24);
+  /* Sampled directly from Charm Brand official satin-bronze logo & warm editorial studio light */
+  --bg: #efeae2;
+  --bg-elevated: #e5ddd1;
+  --surface: #f7f3ec;
+  --surface-strong: #ece4d7;
+  --ink: #231c16;
+  --ink-muted: #6c5e50;
+  --bronze: #8c7254;
+  --bronze-deep: #6e573e;
+  --bronze-light: #b29570;
+  --bronze-soft: rgba(140, 114, 84, 0.13);
+  --rose-tag: #9c4a3e;
+  --border: rgba(35, 28, 22, 0.12);
+  --border-strong: rgba(140, 114, 84, 0.38);
+  --glass: rgba(247, 243, 236, 0.88);
+  --shadow: 0 24px 60px -28px rgba(45, 33, 21, 0.25);
   color-scheme: light;
 }
 
 [data-theme="night"] {
-  --bg: #091411;
-  --bg-elevated: #0f201b;
-  --surface: #142923;
-  --surface-strong: #1c362e;
-  --ink: #f3ede2;
-  --ink-muted: #a6bbb3;
-  --accent: #31a084;
-  --accent-bright: #45be9f;
-  --accent-soft: rgba(49, 160, 132, 0.16);
-  --bronze: #d2a878;
-  --border: rgba(243, 237, 226, 0.12);
-  --border-strong: rgba(49, 160, 132, 0.4);
-  --glass: rgba(9, 20, 17, 0.92);
-  --shadow: 0 26px 60px -20px rgba(0, 0, 0, 0.72);
+  /* Roasted espresso-velvet & satin cashmere-bronze */
+  --bg: #16120f;
+  --bg-elevated: #201a15;
+  --surface: #28211b;
+  --surface-strong: #342b23;
+  --ink: #f5efe7;
+  --ink-muted: #bfb2a2;
+  --bronze: #c7a982;
+  --bronze-deep: #dec39d;
+  --bronze-light: #a68863;
+  --bronze-soft: rgba(199, 169, 130, 0.16);
+  --rose-tag: #d97766;
+  --border: rgba(245, 239, 231, 0.12);
+  --border-strong: rgba(199, 169, 130, 0.4);
+  --glass: rgba(22, 18, 15, 0.88);
+  --shadow: 0 28px 66px -22px rgba(0, 0, 0, 0.72);
   color-scheme: dark;
 }
 
@@ -52,8 +56,8 @@ body {
   transition: background-color 0.35s ease, color 0.35s ease;
 }
 
-.font-serif-editorial {
-  font-family: Georgia, "Times New Roman", serif;
+.font-editorial {
+  font-family: var(--font-cormorant), Georgia, "Times New Roman", serif;
 }
 
 a {
@@ -72,14 +76,14 @@ textarea {
 .desktop-nav {
   display: flex;
   align-items: center;
-  gap: 1.5rem;
+  gap: 1.75rem;
 }
 
 .mobile-only {
   display: none;
 }
 
-@media (max-width: 820px) {
+@media (max-width: 860px) {
   .desktop-nav {
     display: none;
   }
@@ -88,78 +92,112 @@ textarea {
   }
 }
 
-/* Bespoke Malachite-Emerald Editorial Hero (No black/gold or pink/white) */
-.atelier-hero {
+/* Signature Charm Brand Satin-Taupe Hero (Matches official logo gradient) */
+.charm-hero {
   background:
-    radial-gradient(circle at 80% 24%, rgba(49, 160, 132, 0.24), transparent 46%),
-    radial-gradient(circle at 16% 86%, rgba(190, 146, 98, 0.2), transparent 44%),
-    linear-gradient(155deg, #0b1c17 0%, #14332a 54%, #0d211b 100%);
-  color: #f4efe6;
-  border-bottom: 1px solid rgba(244, 239, 230, 0.14);
+    radial-gradient(circle at 82% 24%, rgba(199, 169, 130, 0.28), transparent 46%),
+    radial-gradient(circle at 12% 84%, rgba(140, 114, 84, 0.24), transparent 48%),
+    linear-gradient(135deg, #272019 0%, #3b3025 48%, #544434 100%);
+  color: #f7f2ea;
+  border-bottom: 1px solid rgba(199, 169, 130, 0.26);
   position: relative;
   overflow: hidden;
 }
 
-/* Subtle architectural arch depth */
-.atelier-arch {
-  border-radius: 999px 999px 24px 24px;
-  border: 1px solid rgba(210, 168, 120, 0.35);
-  background: linear-gradient(180deg, rgba(244, 239, 230, 0.08) 0%, rgba(11, 28, 23, 0.45) 100%);
-  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+/* Restrained Interactive 3D Editorial Frame */
+.hero-editorial-grid {
+  perspective: 1200px;
 }
 
-.atelier-arch:hover {
-  transform: translateY(-4px);
-}
-
-/* Cards */
-.editorial-card {
+.hero-portrait-card {
   position: relative;
   overflow: hidden;
-  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+  border-radius: 18px;
+  border: 1px solid rgba(247, 242, 234, 0.2);
+  box-shadow: 0 28px 64px -24px rgba(15, 11, 7, 0.7);
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease;
+  will-change: transform;
+}
+
+.hero-portrait-card img {
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-portrait-card:hover {
+  border-color: rgba(222, 195, 157, 0.55);
+}
+
+.hero-portrait-card:hover img {
+  transform: scale(1.04);
+}
+
+/* Refined boutique product cards */
+.boutique-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
     border-color 0.25s ease,
-    box-shadow 0.28s ease;
+    box-shadow 0.32s ease;
 }
 
-.editorial-card:hover {
+.boutique-card:hover {
   transform: translateY(-4px);
   border-color: var(--border-strong);
   box-shadow: var(--shadow);
 }
 
-.btn-emerald {
-  background: var(--accent);
-  color: #f7f4ee;
+.boutique-card img {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.boutique-card:hover img {
+  transform: scale(1.03);
+}
+
+/* Buttons */
+.btn-bronze {
+  background: var(--bronze);
+  color: #faf6f0;
   border: none;
   cursor: pointer;
   font-weight: 600;
-  transition: background-color 0.2s ease, transform 0.2s ease;
+  letter-spacing: 0.02em;
+  transition: background-color 0.22s ease, transform 0.22s ease, box-shadow 0.25s ease;
 }
 
-.btn-emerald:hover {
-  background: var(--accent-bright);
+[data-theme="night"] .btn-bronze {
+  color: #19140f;
+}
+
+.btn-bronze:hover {
+  background: var(--bronze-deep);
   transform: translateY(-1px);
+  box-shadow: 0 12px 28px -10px rgba(140, 114, 84, 0.5);
 }
 
-.btn-ghost {
-  background: var(--surface);
+.btn-outline {
+  background: transparent;
   color: var(--ink);
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-strong);
   cursor: pointer;
-  transition: border-color 0.2s ease, background-color 0.2s ease;
+  font-weight: 500;
+  transition: background-color 0.22s ease, border-color 0.22s ease;
 }
 
-.btn-ghost:hover {
-  border-color: var(--border-strong);
-  background: var(--surface-strong);
+.btn-outline:hover {
+  background: var(--bronze-soft);
+  border-color: var(--bronze);
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .atelier-arch,
-  .editorial-card,
-  .btn-emerald,
-  .btn-ghost {
+  .hero-portrait-card,
+  .hero-portrait-card img,
+  .boutique-card,
+  .boutique-card img,
+  .btn-bronze,
+  .btn-outline {
     transition: none !important;
     transform: none !important;
   }
