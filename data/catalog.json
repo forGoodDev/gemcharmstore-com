@@ -1,0 +1,428 @@
+{
+  "source": "https://gemcharmstore.com",
+  "capturedAt": "2026-12-09T08:06:05.231Z",
+  "sourceTotal": 17,
+  "pageCount": 1,
+  "bestsellerIds": [
+    589015,
+    757569,
+    489061,
+    592311,
+    589128,
+    548326,
+    607720,
+    766887,
+    750392,
+    746703,
+    584140,
+    622309,
+    763194,
+    622308,
+    483406,
+    624684,
+    746627
+  ],
+  "categories": [
+    {
+      "id": 163374,
+      "name": "Гоёл Чимэглэл",
+      "parent": null,
+      "order": 0
+    },
+    {
+      "id": 271790,
+      "name": "Технологи",
+      "parent": null,
+      "order": 1
+    },
+    {
+      "id": 276268,
+      "name": "Гэр Ахуй",
+      "parent": null,
+      "order": 1
+    },
+    {
+      "id": 277233,
+      "name": "Үсний Бараа",
+      "parent": null,
+      "order": 1
+    },
+    {
+      "id": 271789,
+      "name": "Эмэгтэй Хувцас",
+      "parent": null,
+      "order": 2
+    },
+    {
+      "id": 271788,
+      "name": "Хүүхдийн Тоглоом",
+      "parent": null,
+      "order": 3
+    },
+    {
+      "id": 184134,
+      "name": "Dress",
+      "parent": null,
+      "order": 4
+    }
+  ],
+  "products": [
+    {
+      "id": 766887,
+      "name": "Ванны Чулуун Дэвсгэр",
+      "path": "/products/276268/766887",
+      "categories": [
+        276268
+      ],
+      "price": 95000,
+      "sale": 74000,
+      "availability": "available",
+      "sku": "",
+      "images": [
+        "https://cdn.zochil.shop/a1d87f85-1dc1-4eba-aba8-ba38468a888e.jpg",
+        "https://cdn.zochil.shop/5ada1310-3299-41a5-9eb5-2036c43b4274.jpg"
+      ]
+    },
+    {
+      "id": 763194,
+      "name": "Уураар Цэвэрлэгч(Өндөр Даралтын)",
+      "path": "/products/276268/763194",
+      "categories": [
+        276268
+      ],
+      "price": 200000,
+      "sale": 150000,
+      "availability": "available",
+      "sku": "",
+      "images": [
+        "https://cdn.zochil.shop/86c2b663-9ba9-4fa1-ab1a-3d6f53693c86.png",
+        "https://cdn.zochil.shop/cd26ba49-7bf9-4154-a1dd-27da94cfc5f5.png",
+        "https://cdn.zochil.shop/46f99c40-9e0e-489a-adbd-26cef0909c1f.png",
+        "https://cdn.zochil.shop/4b105a67-4f16-4531-a1bc-6de9f1225801.png",
+        "https://cdn.zochil.shop/e1bf063d-7998-417e-b31a-ce06aa37051e.png",
+        "https://cdn.zochil.shop/42a3bf5c-bdd0-4613-a7fd-08ed43b09a91.png",
+        "https://cdn.zochil.shop/7047f304-4551-4889-b725-80da2247ebe2.png",
+        "https://cdn.zochil.shop/0fa6dca3-5a06-4fb9-b8cc-b18724722073.png",
+        "https://cdn.zochil.shop/7538e775-0843-4ef1-bf47-6b07f4863603.png"
+      ]
+    },
+    {
+      "id": 757569,
+      "name": "Соронзон Маскара 1+1🥰",
+      "path": "/products/271789/757569",
+      "categories": [
+        271789
+      ],
+      "price": 50000,
+      "sale": 39900,
+      "availability": "sold-out",
+      "sku": "",
+      "images": [
+        "https://cdn.zochil.shop/5b54c695-7aec-422c-ae26-d6fe534a23fd.png",
+        "https://cdn.zochil.shop/b81d5040-22b7-456b-8d13-72ec57db19d1.png",
+        "https://cdn.zochil.shop/d7f2e738-9e82-4289-acf5-3dde1d18d0b0.png",
+        "https://cdn.zochil.shop/8aad9c54-087e-4ac0-9c08-03bebad58542.png",
+        "https://cdn.zochil.shop/bcbc369e-81e3-451a-9a46-3d49f366d5d6.png",
+        "https://cdn.zochil.shop/0650e50c-5402-4343-8b4c-4d93a1162ca1.png"
+      ]
+    },
+    {
+      "id": 750392,
+      "name": "Өвлийн Шилэн Трико",
+      "path": "/products/271789/750392",
+      "categories": [
+        271789
+      ],
+      "price": 85000,
+      "sale": 30500,
+      "availability": "available",
+      "sku": "",
+      "images": [
+        "https://cdn.zochil.shop/ad241d62-3653-4776-acd5-fcc44ecab137.png",
+        "https://cdn.zochil.shop/cd07b927-b7b6-47b8-8d6f-3c2f691059b3.png",
+        "https://cdn.zochil.shop/be6875fe-34a8-4181-bb02-de43b30a9c7a.webp"
+      ]
+    },
+    {
+      "id": 746703,
+      "name": "Шидэт Самбар",
+      "path": "/products/271788/746703",
+      "categories": [
+        271788
+      ],
+      "price": 65000,
+      "sale": 26000,
+      "availability": "available",
+      "sku": "",
+      "images": [
+        "https://cdn.zochil.shop/0354df63-29b9-42c4-b783-6011c789fb05.jpg",
+        "https://cdn.zochil.shop/50906efc-0bf9-4b0a-8cc6-227afb7645be.jpg",
+        "https://cdn.zochil.shop/2830a2f8-eb00-4e25-881f-fc0b33e92b6d.jpg",
+        "https://cdn.zochil.shop/ebd68e1b-3f65-4950-98de-c1c8d829464a.jpg"
+      ]
+    },
+    {
+      "id": 746627,
+      "name": "Соронзон Minecraft",
+      "path": "/products/271788/746627",
+      "categories": [
+        271788
+      ],
+      "price": 69900,
+      "sale": 43500,
+      "availability": "available",
+      "sku": "",
+      "images": [
+        "https://cdn.zochil.shop/0e1763b6-03a5-49cc-9200-29834e53051c.jpg",
+        "https://cdn.zochil.shop/d744f4cc-6cab-40de-89c3-c73263f0799b.jpg",
+        "https://cdn.zochil.shop/f558b64e-5416-481a-80ea-e88189c36971.png",
+        "https://cdn.zochil.shop/87c32a1f-c95e-4986-a579-b02e2c10b532.png",
+        "https://cdn.zochil.shop/783b5cce-225c-45f6-b564-b4ed0d2eada9.jpg",
+        "https://cdn.zochil.shop/535a3627-a6b3-47b7-9f52-0379b1f3416a.jpg",
+        "https://cdn.zochil.shop/95fdc736-504d-489b-be3f-9b0eb6a5146c.jpg",
+        "https://cdn.zochil.shop/5be79874-d6ac-4b13-a4dd-dc09d50217ec.jpg",
+        "https://cdn.zochil.shop/2849e02b-ffd2-4a4a-928d-af37af0c2063.jpg"
+      ]
+    },
+    {
+      "id": 624684,
+      "name": "Эр Цэрэг -Cuban Chain",
+      "path": "/products/163374/624684",
+      "categories": [
+        163374
+      ],
+      "price": 109000,
+      "sale": 72500,
+      "availability": "available",
+      "sku": "",
+      "images": [
+        "https://cdn.zochil.shop/25c9b6fa-0abf-4d22-b049-0a3a40fd5129.png",
+        "https://cdn.zochil.shop/9395c39f-4b54-4031-a6f6-e2203b166423.png",
+        "https://cdn.zochil.shop/046f75b7-c4b0-46f7-8399-6b59fb2fec9f.png"
+      ]
+    },
+    {
+      "id": 622309,
+      "name": "Хүү Бэлэг- Cuban Chain",
+      "path": "/products/163374/622309",
+      "categories": [
+        163374
+      ],
+      "price": 109000,
+      "sale": 72500,
+      "availability": "available",
+      "sku": "",
+      "images": [
+        "https://cdn.zochil.shop/9ce29056-ba96-46cc-82a8-93a52df91089.png",
+        "https://cdn.zochil.shop/69f39f03-a63d-48bb-afa8-88ae3e621c67.png",
+        "https://cdn.zochil.shop/924794cc-4054-4d43-995d-63f4c19ffad4.png",
+        "https://cdn.zochil.shop/e8908dfa-7656-4376-a029-0cd0b358ce90.png",
+        "https://cdn.zochil.shop/b39db44b-efdc-410a-acde-cbf1a1351809.png",
+        "https://cdn.zochil.shop/cb1ef990-6b02-43b6-8bb3-275d8af27ef9.png"
+      ]
+    },
+    {
+      "id": 622308,
+      "name": "Аавын Бэлэг- Cuban Chain",
+      "path": "/products/163374/622308",
+      "categories": [
+        163374
+      ],
+      "price": 109000,
+      "sale": 72500,
+      "availability": "available",
+      "sku": "",
+      "images": [
+        "https://cdn.zochil.shop/2270cfa4-7a33-41f4-9c4e-b06e9e028169.png",
+        "https://cdn.zochil.shop/5b854aa0-2b89-419e-80a1-c5f1e66113dd.png",
+        "https://cdn.zochil.shop/e7de35a3-c2a9-4e51-9072-9237b4f041ee.png",
+        "https://cdn.zochil.shop/c9510452-5893-4cd3-8dd5-defd0267f1e4.png",
+        "https://cdn.zochil.shop/22cd23b2-446d-4d0f-a705-201b29b4b4f2.png",
+        "https://cdn.zochil.shop/f7cfc394-4bfe-49f6-85ab-ffa5d17b91cf.png"
+      ]
+    },
+    {
+      "id": 607720,
+      "name": "Хайртдаа-Cuban Chain",
+      "path": "/products/163374/607720",
+      "categories": [
+        163374
+      ],
+      "price": 109000,
+      "sale": 72500,
+      "availability": "available",
+      "sku": "",
+      "images": [
+        "https://cdn.zochil.shop/52db3d41-7c75-457d-9e05-7b11ae0eb4a1.png",
+        "https://cdn.zochil.shop/4743df7f-3fee-4001-99a9-2bf9a3437238.png",
+        "https://cdn.zochil.shop/02ac39a2-950a-4084-9efd-685b406cbcde.jpg",
+        "https://cdn.zochil.shop/000e5613-9341-4fb6-87a0-8f65ea7b0b0e.jpg"
+      ]
+    },
+    {
+      "id": 592311,
+      "name": "Хясаат Сувд Зүүлт",
+      "path": "/products/163374/592311",
+      "categories": [
+        163374
+      ],
+      "price": 85000,
+      "sale": 55000,
+      "availability": "available",
+      "sku": "",
+      "images": [
+        "https://cdn.zochil.shop/7e9e5b2b-1d52-4a07-9f41-a0c325b99451.png",
+        "https://cdn.zochil.shop/bab76f00-45e6-4a24-b2cb-9ea5b4a9b091.png",
+        "https://cdn.zochil.shop/371c193d-77b2-4953-9ccd-f2af66082f85.png",
+        "https://cdn.zochil.shop/1eb30e57-df02-4949-92e3-ba0e219ab853.png",
+        "https://cdn.zochil.shop/f1e7516c-db8d-45dc-ace3-5c732fc867a1.png",
+        "https://cdn.zochil.shop/a116d85c-3716-46e2-acbd-4a26889afb1b.png"
+      ]
+    },
+    {
+      "id": 589128,
+      "name": "Титэм Бөгж",
+      "path": "/products/163374/589128",
+      "categories": [
+        163374
+      ],
+      "price": 200000,
+      "sale": 89000,
+      "availability": "available",
+      "sku": "",
+      "images": [
+        "https://cdn.zochil.shop/bd788ffa-9237-439f-88f9-c68bfb2346e8.png",
+        "https://cdn.zochil.shop/d816385c-abbc-471c-bfa7-0c74a3f54e77.png",
+        "https://cdn.zochil.shop/c1669625-e1bd-4f66-bee0-544f40517202.png",
+        "https://cdn.zochil.shop/fc943ea2-7807-4fb6-b334-49e0b9fddf2a.png",
+        "https://cdn.zochil.shop/ae0d2fa5-b3b5-4e1b-b739-d288f1fa6217.png",
+        "https://cdn.zochil.shop/35b702ce-df0f-43ec-9aef-d9abbbe47aee.png",
+        "https://cdn.zochil.shop/2c474a71-5cb8-4217-b1ed-f4be095c544e.png",
+        "https://cdn.zochil.shop/d6d94856-bb56-4eee-9f8f-cd1f701e9063.png",
+        "https://cdn.zochil.shop/2ab95358-68c9-462b-a438-1757781ee74d.png",
+        "https://cdn.zochil.shop/a328cd62-b35e-449a-8df7-7eb3d8d48bba.png",
+        "https://cdn.zochil.shop/fd3d2727-5ef1-47c2-9de0-f55b27df5328.png",
+        "https://cdn.zochil.shop/c6d4fe42-ba78-4f57-86bc-3d0d60d0e3ee.png"
+      ]
+    },
+    {
+      "id": 589015,
+      "name": "Чарм Зүүлт",
+      "path": "/products/163374/589015",
+      "categories": [
+        163374
+      ],
+      "price": 100000,
+      "sale": 65000,
+      "availability": "available",
+      "sku": "",
+      "images": [
+        "https://cdn.zochil.shop/6b32ebbe-904a-4fa9-a2b8-b8787d535636.png",
+        "https://cdn.zochil.shop/fff98ac8-67f3-4133-ac06-02abc3861083.png",
+        "https://cdn.zochil.shop/fcca9125-91da-4edc-8306-ef017514ef6b.png",
+        "https://cdn.zochil.shop/55bb7b00-037e-4df4-a36d-3e6e621b17f5.png",
+        "https://cdn.zochil.shop/275aa19d-5ce7-49c8-aa55-11837a50a7ee.png",
+        "https://cdn.zochil.shop/65e73625-c208-48e6-bdfb-5201b98f51fe.png",
+        "https://cdn.zochil.shop/f7687e5d-57bf-4696-a4a8-119ec3c9d11a.png",
+        "https://cdn.zochil.shop/b389f1ba-eb1d-4b64-a05d-20eb699f39b0.png",
+        "https://cdn.zochil.shop/e9ee3bc9-984d-434e-9485-d279ef078344.png",
+        "https://cdn.zochil.shop/880983ce-10e8-44eb-bffa-769e9679f10a.png",
+        "https://cdn.zochil.shop/b675e16c-0fa2-43e0-a39e-f429b222a4be.png",
+        "https://cdn.zochil.shop/ce4b7fc6-5a00-4725-92d4-1d284a042b28.png",
+        "https://cdn.zochil.shop/274fcc66-184d-4929-a44a-7863c0a38922.png",
+        "https://cdn.zochil.shop/cee413be-672b-4595-947b-56da979df3ee.png",
+        "https://cdn.zochil.shop/2723d180-8603-4f2d-9bb5-23e5528fd791.png",
+        "https://cdn.zochil.shop/d9d79940-8f39-4574-aed3-7bd87b233b73.png",
+        "https://cdn.zochil.shop/d0a63c4a-b101-4cfc-844d-35117b06886b.png",
+        "https://cdn.zochil.shop/8609cfad-5e8d-4aeb-b814-37267a222191.png"
+      ]
+    },
+    {
+      "id": 584140,
+      "name": "Хос Соронзон Бугуйвч",
+      "path": "/products/163374/584140",
+      "categories": [
+        163374
+      ],
+      "price": 120000,
+      "sale": 60000,
+      "availability": "available",
+      "sku": "12334₮\"-бөdafaбйөй",
+      "images": [
+        "https://cdn.zochil.shop/c27de9b0-6894-4249-81e0-3d9bc717ddf1.png",
+        "https://cdn.zochil.shop/9867a090-5df2-4df3-8f39-edf3629d5a39.png",
+        "https://cdn.zochil.shop/7c26ae61-2f23-4f05-9506-9c442a1313e7.png",
+        "https://cdn.zochil.shop/5449c9f8-a32a-4d49-8574-7d1079b783c7.png",
+        "https://cdn.zochil.shop/892c8c88-72ff-47ff-9b92-1b4acc620dc8.png"
+      ]
+    },
+    {
+      "id": 548326,
+      "name": "Чарм-Хөвсгөр Бөгж",
+      "path": "/products/163374/548326",
+      "categories": [
+        163374
+      ],
+      "price": 110000,
+      "sale": 85000,
+      "availability": "available",
+      "sku": "12334₮\"-бө",
+      "images": [
+        "https://cdn.zochil.shop/a49ddff1-e749-4d20-b7f5-dfda6cf75407.png",
+        "https://cdn.zochil.shop/1d6c9a7e-ade5-4a4b-8dcc-00e512695958.png",
+        "https://cdn.zochil.shop/c59c1d99-ca73-4bfe-b7f4-6b9417d3d381.png",
+        "https://cdn.zochil.shop/14d3a03b-557c-4bec-aa21-e4a40079cc30.png",
+        "https://cdn.zochil.shop/dee0913c-49a9-4a25-adef-dfb7dad3df84.png"
+      ]
+    },
+    {
+      "id": 489061,
+      "name": "Чарм Бөгж",
+      "path": "/products/163374/489061",
+      "categories": [
+        163374
+      ],
+      "price": 100000,
+      "sale": 69000,
+      "availability": "available",
+      "sku": "",
+      "images": [
+        "https://cdn.zochil.shop/91ec6e11-215b-45a2-a852-fd901ff32d9d.png",
+        "https://cdn.zochil.shop/b282e29a-6b64-459a-b18f-1d5a68ebfd22.png",
+        "https://cdn.zochil.shop/6567dac6-91ce-407d-8f2b-4805987b6a83.png",
+        "https://cdn.zochil.shop/b1e87856-be46-49ad-817b-96bfcf54d466.png",
+        "https://cdn.zochil.shop/bcb8c0c4-d1fc-42c0-a28d-d502a342fb96.png",
+        "https://cdn.zochil.shop/47e3878a-1772-4353-ace2-458c9eb49f5a.png",
+        "https://cdn.zochil.shop/9118e7a0-f09e-4295-b4cb-ad114b3a1921.png",
+        "https://cdn.zochil.shop/690290e1-c32d-4cdf-b413-0cc092852b5a.png",
+        "https://cdn.zochil.shop/2e9f94f1-13b6-4e73-b6c4-e4ebcc4d0d6f.png",
+        "https://cdn.zochil.shop/433a8f8c-c901-433f-98e9-6ea6ed66c55a.png",
+        "https://cdn.zochil.shop/996012d4-24ba-4a16-b345-b28aa325309a.png",
+        "https://cdn.zochil.shop/a0b6abf6-e611-4c39-9946-c84acd18098a.png",
+        "https://cdn.zochil.shop/9674396f-d47e-4db8-995f-b68d6f78360a.png",
+        "https://cdn.zochil.shop/b3fe01e9-c0a0-4a4c-bd8b-a33b568b75a0.png",
+        "https://cdn.zochil.shop/f5aeee92-22d5-456e-b9be-e4a47aefee5e.png",
+        "https://cdn.zochil.shop/43cea714-3f45-4dc6-ba7b-1fb93db5041f.png",
+        "https://cdn.zochil.shop/4e98b5ea-353b-48a4-9861-041a3180cf0b.png"
+      ]
+    },
+    {
+      "id": 483406,
+      "name": "Алтлаг Хөвд Бөгж Сет- 10 КАРАТ АЛТ",
+      "path": "/products/163374/483406",
+      "categories": [
+        163374
+      ],
+      "price": 399000,
+      "sale": 299000,
+      "availability": "available",
+      "sku": "12345",
+      "images": [
+        "https://cdn.zochil.shop/7c36f9c2-134b-4988-8c7a-95732fbf59e0.png",
+        "https://cdn.zochil.shop/f74d321e-1d26-4f6f-93c3-2903fe713e2b.png",
+        "https://cdn.zochil.shop/cf942064-6190-481b-a9cc-6a435c00999a.png",
+        "https://cdn.zochil.shop/5f94eeb6-9c04-4109-87e0-6548d65f3645.png"
+      ]
+    }
+  ]
+}

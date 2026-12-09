@@ -1,0 +1,236 @@
+:root,
+[data-theme="day"] {
+  --bg: #ede5d8;
+  --bg-elevated: #e4d9c8;
+  --surface: #f5efe6;
+  --surface-strong: #eae0d1;
+  --ink: #1c150e;
+  --ink-muted: #665643;
+  --gold: #b5842e;
+  --gold-bright: #d9a94e;
+  --gold-soft: rgba(181, 132, 46, 0.14);
+  --border: rgba(28, 21, 14, 0.13);
+  --border-strong: rgba(181, 132, 46, 0.42);
+  --glass: rgba(16, 13, 10, 0.9);
+  --shadow: 0 24px 56px -22px rgba(40, 28, 12, 0.28);
+  color-scheme: light;
+}
+
+[data-theme="night"] {
+  --bg: #0c0a08;
+  --bg-elevated: #14110d;
+  --surface: #1b1611;
+  --surface-strong: #261f18;
+  --ink: #f8f1e5;
+  --ink-muted: #c2b39c;
+  --gold: #e5b860;
+  --gold-bright: #f7d98e;
+  --gold-soft: rgba(229, 184, 96, 0.16);
+  --border: rgba(248, 241, 229, 0.12);
+  --border-strong: rgba(229, 184, 96, 0.45);
+  --glass: rgba(12, 10, 8, 0.92);
+  --shadow: 0 28px 64px -20px rgba(0, 0, 0, 0.8);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Onest Variable", "Onest", system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  overflow-x: hidden;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+}
+
+@media (max-width: 768px) {
+  .desktop-nav {
+    display: none;
+  }
+}
+
+/* Opulent Obsidian-Gold Jewelry Hero */
+.jewelry-hero {
+  background:
+    radial-gradient(circle at 78% 26%, rgba(230, 185, 99, 0.28), transparent 44%),
+    radial-gradient(circle at 18% 82%, rgba(212, 162, 76, 0.18), transparent 45%),
+    linear-gradient(145deg, #0b0907 0%, #1a140e 52%, #0e0b08 100%);
+  color: #faf3e8;
+  border-bottom: 1px solid rgba(230, 185, 99, 0.28);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Twinkling Diamond Sparkles */
+.sparkle {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  pointer-events: none;
+  background: radial-gradient(circle, #fff8e6 0%, #f5d58c 40%, transparent 72%);
+  clip-path: polygon(50% 0%, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0% 50%, 40% 40%);
+  animation: twinkle 3.2s ease-in-out infinite;
+}
+
+.sparkle.s1 { top: 16%; left: 12%; animation-delay: 0s; width: 14px; height: 14px; }
+.sparkle.s2 { top: 28%; right: 18%; animation-delay: 0.9s; width: 18px; height: 18px; }
+.sparkle.s3 { bottom: 22%; left: 42%; animation-delay: 1.7s; width: 12px; height: 12px; }
+.sparkle.s4 { top: 62%; right: 8%; animation-delay: 2.3s; width: 16px; height: 16px; }
+.sparkle.s5 { top: 14%; left: 54%; animation-delay: 1.2s; width: 10px; height: 10px; }
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; transform: scale(0.65) rotate(0deg); }
+  50% { opacity: 1; transform: scale(1.25) rotate(45deg); }
+}
+
+/* Gold Shimmer Text */
+.gold-shimmer-text {
+  background: linear-gradient(110deg, #c9963b 10%, #fff1c9 45%, #e5b860 65%, #b5842e 90%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: goldShine 4.5s linear infinite;
+}
+
+@keyframes goldShine {
+  to { background-position: 220% center; }
+}
+
+/* Refined 3D Velvet Showcase */
+.jewel-stage-wrap {
+  perspective: 1100px;
+}
+
+.jewel-stage {
+  transform-style: preserve-3d;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.jewel-float {
+  animation: jewelFloat 5.2s ease-in-out infinite;
+}
+
+@keyframes jewelFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Marquee */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 2.5rem;
+  animation: marquee 26s linear infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Luxury Card with Golden Sheen */
+.product-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s ease,
+    box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow);
+}
+
+.product-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 22%,
+    rgba(247, 217, 142, 0.22) 50%,
+    transparent 78%
+  );
+  transform: translateX(-125%);
+  transition: transform 0.72s ease;
+  pointer-events: none;
+}
+
+.product-card:hover::after {
+  transform: translateX(125%);
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #b5842e, #e5b860, #c89438);
+  background-size: 180% auto;
+  color: #161008;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform 0.2s ease, box-shadow 0.25s ease, background-position 0.35s ease;
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  background-position: right center;
+  box-shadow: 0 12px 30px -8px rgba(229, 184, 96, 0.55);
+}
+
+.btn-ghost {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-ghost:hover {
+  border-color: var(--border-strong);
+  background: var(--surface-strong);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .sparkle,
+  .gold-shimmer-text,
+  .jewel-float,
+  .marquee-track {
+    animation: none !important;
+  }
+  .jewel-stage,
+  .product-card,
+  .product-card::after,
+  .btn-gold,
+  .btn-ghost {
+    transition: none !important;
+    transform: none !important;
+  }
+}
